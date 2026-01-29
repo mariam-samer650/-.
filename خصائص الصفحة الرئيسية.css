@@ -1,0 +1,116 @@
+body {
+  margin: 0; /* إزالة الهوامش الافتراضية من الصفحة */
+  padding: 0; /* إزالة الحشو الداخلي */
+  height: 100%; /* جعل الطول يأخذ كامل الشاشة */
+  font-family: 'Traditional Arabic', sans-serif; /* نوع الخط المستخدم */
+}
+
+/* فيديو يغطي الشاشة بالكامل */
+.background_video video {
+  position: fixed; /* تثبيت الفيديو في الخلفية */
+  top: 0;
+  left: 0;
+  width: 100%; /* عرض الفيديو يملأ الشاشة */
+  height: 100%; /* ارتفاع الفيديو يملأ الشاشة */
+  object-fit: cover; /* يملأ الفيديو المساحة بدون تشويه */
+  z-index: -1; /* خلف كل العناصر */
+}
+
+/* تنسيق عنوان h1 ليظهر في منتصف الشاشة */
+h1 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); /* محاذاة للمنتصف */
+  color: white; /* لون النص أبيض */
+  font-size: 48px; /* حجم الخط */
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7); /* ظل للنص ليظهر بشكل أوضح */
+  text-align: center; /* توسيط النص */
+}
+
+/* تنسيق روابط التنقل */
+.links {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+
+.links a {
+  color: white;
+  background: rgba(0, 0, 0, 0.5); /* خلفية شفافة غامقة */
+  padding: 10px 15px;
+  margin: 5px;
+  text-decoration: none;
+  font-size: 16px;
+  border-radius: 5px;
+  display: inline-block;
+}
+
+.links a:hover {
+  background: rgba(255, 255, 255, 0.3); /* تغيير الخلفية عند التمرير */
+}
+
+/* تنسيق أزرار المعلومات */
+.links button {
+  position: absolute;
+  top: 2px;
+  color: white;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 10px 15px;
+  margin: 5px;
+  text-decoration: none;
+  font-size: 16px;
+  white-space: nowrap;
+}
+
+.links button:hover {
+  background: rgba(255, 255, 255, 0.3); /* تأثير عند التمرير */
+}
+
+/* تنسيق أزرار التحكم بحجم الصفحة */
+.input input {
+  position: absolute;
+  top: 20px;
+  color: white;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 10px 15px;
+  margin: 5px;
+  text-decoration: none;
+  font-size: 16px;
+  white-space: nowrap;
+}
+
+.input input:hover {
+  background: rgba(255, 255, 255, 0.3); /* تأثير عند التمرير */
+}
+
+/* شريط الأخبار في الأعلى */
+.top-bar {
+  width: 100%;
+  background: #7a7574; /* لون الخلفية رمادي */
+  color: white; /* لون النص أبيض */
+  overflow: hidden;
+  position: fixed;
+  top: 0;
+  right: 0;
+  z-index: 9999; /* فوق كل العناصر */
+  height: 30px;
+  display: flex;
+  align-items: center;
+  font-family: Arial;
+}
+
+/* النص المتحرك داخل شريط الأخبار */
+.marquee-text {
+  display: inline-block;
+  white-space: nowrap;
+  padding-left: 100%;
+  animation: scroll 15s linear infinite; /* تطبيق حركة التمرير */
+  font-size: 18px;
+}
+
+/* تحريك النص من اليمين لليسار */
+@keyframes scroll {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-100%); }
+}

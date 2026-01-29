@@ -1,0 +1,152 @@
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="خصائص 3.css">
+  <title>Fitness Exercises</title>
+
+  <div class="links" style=" position: absolute; top: 20px; left: 20px;">
+    <a href="ترجمة الصفحة الرئيسية.html" target="_blank">Home Page</a>
+    <a href="ترجمة صفحة التغذية.html" target="_blank">Healthy nutrition</a>  
+    <a href="ترجمة صفحة الأسئلة.html" target="_blank">Questions about you</a>
+    <a href="ترجمة صفحة تسجيل الدخول.html" target="_blank">Login</a>
+    <a href="ترجمة صفحة تواصل معنا.html" target="_blank">Contact Us</a>
+    <a href="الرياضات.html" target="_blank">Click to translate to Arabic</a>
+     <button onclick="readWholePage()"> Click to read the text </button>
+  </div>
+</head>
+
+<body>
+
+      <div class="input">  
+            <input type="button" value="+" onclick="body.style.zoom='200%'" style="position: absolute; right: 20px;" />
+            <input type="button" value="=" onclick="body.style.zoom='100%'" style="position: absolute; right: 80px;" />
+            <input type="button" value="-" onclick="body.style.zoom='50%'" style="position: absolute; right: 140px;" />
+      </div>
+
+      
+  <div class="background">
+    <div class="overlay"></div>
+  </div>
+   <script>
+    function readWholePage() {
+        const elements = document.querySelectorAll('h1, h2, h3, p, li, ol, footer');
+
+        let fullText = '';
+        elements.forEach(el => {
+            if (el.innerText.trim() !== '') {
+                fullText += el.innerText + '. ';
+            }
+        });
+
+        const speech = new SpeechSynthesisUtterance(fullText);
+        speech.lang = 'en'; 
+        window.speechSynthesis.speak(speech);
+    }
+</script>
+
+
+  <b><p>Fitness exercises to reduce your weight and build muscles</p></b>
+
+  <h1>If your weight is less than 50 kg</h1>
+  <h2>You should do the following exercises</h2>
+  <h3>Gym exercises 🏋️‍♀️:</h3>
+  <li>Light resistance training with small weights: helps strengthen muscles without stressing joints</li>
+  <li>Walking on a treadmill: a simple cardio exercise that helps maintain your body fitness</li>
+  <li>Stretching and flexibility exercises: maintain body flexibility and prevent muscle strain</li>
+  <h3>Home exercises 🤸‍♀️:</h3>
+  <li>Balance exercises: strengthen deep muscles and improve balance without much effort</li>
+  <li>Yoga: helps improve flexibility and reduce stress</li>
+  <li>Light rope jumping: raises heart rate and suits your light body</li>
+
+  <h1>If your weight is 50–60 kg</h1>
+  <h2>You should do the following exercises</h2>
+  <h3>Gym exercises 🏋️‍♀️:</h3>
+  <li>Stationary bike: helps burn fat and improves endurance</li>
+  <li>Medium strength exercises: help build muscles and enhance body strength</li>
+  <li>Light arm and leg weights: strengthen muscles while maintaining agility</li>
+  <li>Rowing machine: a full-body workout machine</li>
+  <h3>Home exercises 🤸‍♀️:</h3>
+  <li>Squats: strengthen legs and core muscles</li>
+  <li>Push-ups: strengthen the upper body</li>
+  <li>Light abdominal exercises: improve and tone the abdomen</li>
+
+  <h1>If your weight is 60–70 kg</h1>
+  <h2>You should do the following exercises</h2>
+  <h3>Gym exercises 🏋️‍♀️:</h3>
+  <li>Cardio machines: help burn fat and increase fitness</li>
+  <li>Medium weights: help build muscles and improve body strength</li>
+  <li>Compound exercises: like squats with weights or bench press</li>
+  <h3>Home exercises 🤸‍♀️:</h3>
+  <li>Jumping exercises: improve endurance</li>
+  <li>Plank: strengthens abdominal and back muscles</li>
+  <li>Running in place: increases cardiovascular endurance</li>
+
+  <h1>If your weight is 70–80 kg</h1>
+  <h2>You should do the following exercises</h2>
+  <h3>Gym exercises 🏋️‍♀️:</h3>
+  <li>Stair Master or stairs: strengthen leg muscles and burn fat</li>
+  <li>Moderate weight training: strengthens while maintaining body shape</li>
+  <li>Swimming (if available): excellent and light on joints</li>
+  <h3>Home exercises 🤸‍♀️:</h3>
+  <li>Burpees: powerful for fat burning and improving fitness</li>
+  <li>Zumba or dance workout: effective and fun for fitness</li>
+  <li>Yoga or Pilates: improve flexibility and balance</li>
+
+  <h1>If your weight is 80–90 kg</h1>
+  <h2>You should do the following exercises</h2>
+  <h3>Gym exercises 🏋️‍♀️:</h3>
+  <li>Light cardio: burns fat gently without much stress</li>
+  <li>Strength exercises with caution: strengthen without overloading joints</li>
+  <li>Stretching: improves flexibility and reduces muscle strain</li>
+  <li>Combination of resistance and cardio: balances fat burning and muscle building</li>
+  <h3>Home exercises 🤸‍♀️:</h3>
+  <li>Brisk walking: excellent start to burn body calories</li>
+  <li>Stretching and daily movement: improves body mobility and protects from stiffness</li>
+
+  <h1>If your weight is 90–100 kg</h1>
+  <h2>You should do the following exercises</h2>
+  <h3>Gym exercises 🏋️‍♀️:</h3>
+  <li>Stationary bike: joint-friendly and improves body fitness</li>
+  <li>Machines using only bodyweight or light weights: protect joints and build base strength</li>
+  <li>Gradual treadmill walking: suitable for gradual fat burning</li>
+  <h3>Home exercises 🤸‍♀️:</h3>
+  <li>Simple standing exercises like leg or arm lifts: moderate movement without stress</li>
+  <li>Walking indoors and drinking water frequently: part of healthy daily habits</li>
+
+  <h1>If your weight is more than 100 kg</h1>
+  <h2>You should do the following exercises</h2>
+  <h3>Gym exercises 🏋️‍♀️:</h3>
+  <li>Low resistance cycling or rowing machines: effective cardio without knee stress</li>
+  <li>Swimming if possible: best for this group as it reduces load and moves all muscles</li>
+  <li>Slow treadmill walking with rest: safe and effective start</li>
+  <h3>Home exercises 🤸‍♀️:</h3>
+  <li>Sitting and standing slowly from a chair: simple, safe and helps with balance</li>
+  <li>Raising arms with deep breathing: great start to improve breathing and movement</li>
+
+  <b><p>Fitness exercises to increase your height</p></b>
+  <h2>🏋️‍♀️ Gym exercises:</h2>
+  <ol>
+    <li>Hanging on pull-up bar: helps extend the spine.</li>
+    <li>Swimming: a comprehensive, joint-friendly exercise that promotes growth.</li>
+    <li>Back extension machine: strengthens back muscles and improves posture.</li>
+    <li>Stretching using cable or Swiss ball: increases body flexibility.</li>
+    <li>Using bike or rowing machine: stimulates blood flow and natural growth.</li>
+  </ol>
+
+  <h2>🤸‍♀️ Home exercises:</h2>
+  <ol>
+    <li>Cobra Stretch: extends and strengthens the spine.</li>
+    <li>Hanging from a door or stick: relieves pressure from the spine and improves height.</li>
+    <li>Touching toes: stretches back and leg muscles.</li>
+    <li>Extended side plank: improves balance and opens the chest.</li>
+    <li>Rope jumping or vertical jump: energizes the body and stimulates growth.</li>
+  </ol>
+
+  <footer><a href="ترجمة صفحة الحقوق.html" target="_blank"> © 2025 All rights reserved</a>_ Your Way to Fitness Website</footer>
+
+</body>
+</html>

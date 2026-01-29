@@ -1,0 +1,163 @@
+body {
+    font-family: 'Traditional Arabic', sans-serif;
+    /* تحديد نوع الخط المستخدم في الصفحة بالكامل */
+
+    background-color: #b0e8f1;
+    /* تعيين لون الخلفية للصفحة */
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* استخدام `flexbox` لتنظيم المحتوى داخل الصفحة، وجعل العناصر مرتبة عموديًا ومركزية */
+}
+
+header {
+    font-family: 'Traditional Arabic', sans-serif;
+    /* تحديد نوع الخط المستخدم في العنصر <header> */
+}
+
+.links {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    /* تحديد موضع عنصر الروابط `links` بحيث يكون في أعلى يمين الصفحة */
+}
+
+.links a {
+    color: white;
+    background: rgba(0, 0, 0, 0.5);
+    /* تعيين لون الخلفية للروابط مع تأثير شفافية */
+
+    padding: 10px 15px;
+    margin: 5px;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 5px;
+    display: inline-block;
+    /* تخصيص نمط الروابط بحيث تظهر بشكل زر */
+}
+
+.links a:hover {
+    background: rgba(255, 255, 255, 0.3);
+    /* تغيير لون الخلفية عند تمرير المؤشر فوق الرابط */
+}
+
+.login-box {
+    background-color: rgb(253, 252, 252);
+    /* تعيين لون الخلفية لصندوق تسجيل الدخول */
+
+    border: 2px solid #160a5a;
+    /* إضافة حدود ملونة حول صندوق تسجيل الدخول */
+
+    border-radius: 10px;
+    /* جعل الحواف مستديرة قليلاً */
+
+    padding: 30px;
+    /* تحديد التباعد الداخلي للعناصر داخل الصندوق */
+
+    margin-top: 90px;
+    /* إضافة هامش علوي للصندوق لتحديد موقعه */
+
+    width: 420px;
+    /* تحديد عرض العنصر */
+
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    /* إضافة ظل للصندوق لإعطاء تأثير ثلاثي الأبعاد */
+}
+
+.login-box a {
+    color: white;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 10px 15px;
+    margin: 5px;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 5px;
+    display: inline-block;
+    /* تنسيق الروابط داخل صندوق تسجيل الدخول */
+}
+
+.login-box a:hover {
+    background: rgba(18, 4, 97, 0.3);
+    /* تغيير لون الخلفية عند تمرير المؤشر */
+}
+
+.login-box h1, .login-box h2 {
+    margin-bottom: 20px;
+    text-align: center;
+    /* جعل العناوين داخل صندوق تسجيل الدخول في المنتصف */
+}
+
+.login-box label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    /* جعل التسميات تظهر في سطر منفصل وتحسين وضوحها */
+}
+
+.login-box input[type="text"] {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    /* تنسيق حقول الإدخال لجعلها واضحة وسهلة الاستخدام */
+}
+
+.login-box button {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    /* تصميم زر تسجيل الدخول بحيث يكون بارزًا */
+}
+
+.login-box button:hover {
+    background-color: #0056b3;
+    /* تغيير لون زر تسجيل الدخول عند تمرير المؤشر */
+}
+
+small {
+    background-color: #95c0ee;
+    /* تغيير لون الخلفية للعناصر الصغيرة */
+}
+
+.links button {
+    color: white;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 10px 15px;
+    margin: 5px;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 5px;
+    display: inline-block;
+    /* تنسيق الأزرار داخل `links` بنفس طريقة الروابط */
+}
+
+.links button:hover {
+    background: rgba(255, 255, 255, 0.3);
+    /* تغيير لون الخلفية عند تمرير المؤشر فوق الأزرار */
+}
+
+.input input {
+    color: white;
+    position: absolute;
+    right: 20px;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 10px 15px;
+    margin: 5px;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 5px;
+    display: inline-block;
+    /* تخصيص نمط إدخال البيانات */
+}
+
+.input input:hover {
+    background: rgba(255, 255, 255, 0.3);
+    /* تغيير لون الخلفية عند تمرير المؤشر فوق الحقل */
+}

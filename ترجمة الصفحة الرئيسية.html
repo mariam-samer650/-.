@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="خصائص الصفحة الرئيسية.css">
+  <title>Your way to fitness  </title>
+  
+</head>
+<body>
+   <script>
+    function readWholePage() {
+        const elements = document.querySelectorAll('h1');
+
+        let fullText = '';
+        elements.forEach(el => {
+            if (el.innerText.trim() !== '') {
+                fullText += el.innerText + '. ';
+            }
+        });
+
+        const speech = new SpeechSynthesisUtterance(fullText);
+        speech.lang = 'en'; 
+        window.speechSynthesis.speak(speech);
+    }
+</script>
+ 
+  <video autoplay muted loop>
+    <source src="الفيديوهات/فيديو.mp4" type="video/mp4">
+    The browser does not support video viewing.
+  </video>
+
+  <!-- العنوان الرئيسي -->
+  <h1>Welcome to your road to fitness website</h1>
+
+  <!-- الروابط -->
+  <div class="links" style="position: absolute; top: 20px; left: 20px;">
+    <a href="ترجمة صفحة التغذية.html" target="_blank">Healthy nutrition</a>  
+    <a href="ترجمة صفحة الرياضات.html" target="_blank">Exercises</a>
+    <a href="ترجمة صفحة الأسئلة.html" target="_blank">Questions about you</a>
+    <a href="ترجمة صفحة تسجيل الدخول.html" target="_blank">Log in</a>
+    <a href="ترجمة صفحة تواصل معنا.html" target="_blank">Contact us</a>
+    <a href="الصفحة الرئيسية.html" target="_blank"> Click to translate to Arabic</a>
+    <button onclick="readWholePage()" style="left: 840px;"> Click to read the text </button>
+  </div>
+
+
+   <div class="input">
+    <input type="button" value="+" onclick="body.style.zoom='200%'" style="position: absolute; right: 20px;" />
+    <input type="button" value="=" onclick="body.style.zoom='100%'" style="position: absolute; right: 80px;" />
+    <input type="button" value="-" onclick="body.style.zoom='50%'" style="position: absolute; right: 150px;" />
+  </div>
+
+
+</body>
+</html>

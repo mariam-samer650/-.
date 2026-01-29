@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>صفحة تواصل معنا </title>
+  <link rel="stylesheet" href="خصائص 2.css">
+</head>
+<body>
+  <script>
+    function readArabicText() {
+        const elements = document.querySelectorAll('h1, h2, h3, h4');
+
+        let arabicText = '';
+        elements.forEach(el => {
+            if (el.innerText.trim() !== '') {
+                arabicText += el.innerText + '. ';
+            }
+        });
+
+        const speech = new SpeechSynthesisUtterance(arabicText);
+        speech.lang = 'ar-sa';
+        window.speechSynthesis.speak(speech);
+    }
+</script>
+
+    <div class="links">
+        <a href="الصفحة الرئيسية.html" target="_blank">الصفحة الرئيسية</a>
+        <a href="الرياضات.html" target="_blank">التمارين الرياضية</a>
+        <a href="التغذية.html" target="_blank">التغذية الصحية </a>
+        <a href="صفحة الاهداف.html" target="_blank">اسرار النجاح الرياضي</a>
+        <a href="الأسئلة.html" target="_blank">أسألة عنكَ</a>
+        <a href="تسجيل الدخول.html" target="_blank">تسحيل الدخول </a>
+        <button onclick="readArabicText()" style="right: 345px;"> اضغط لقراءة النص العربي </button>
+      </div>
+
+  <div class="login-box">
+    <h1>  للتواصل معنا</h1>
+
+    <form>          
+        <h2 style="text-align: right;"><label>كيف تريد التواصل معنا؟</label></h2>
+        <h3><br><input type="radio" name="كيف تريد التواصل معنا؟"> بريد إلكتروني<br></h3>
+        <h3><input type="radio" name="كيف تريد التواصل معنا؟"> هاتف<br></h3>
+        <h3><input type="radio" name="كيف تريد التواصل معنا؟"> رقم الفاكس<br></h3>  
+        <h3><input type="radio" name="كيف تريد التواصل معنا؟"> الانستغرام <br></h3>
+        <h3><input type="radio" name="كيف تريد التواصل معنا؟"> الفيسبوك<br></h3>
+        <h3><input type="radio" name="كيف تريد التواصل معنا؟"> سناب شات<br></h3>
+        <h3><input type="radio" name="كيف تريد التواصل معنا؟"> تيك توك<br></h3>
+        <h3><input type="radio" name="كيف تريد التواصل معنا؟"> غير ذلك<br></h3>
+
+    </form>
+    <h3>اذا كنت تريد التواصل معنا عن طريق البريد الالكتروني</h3>
+    <h4> فهذا البريد الخاص بنا <small> fady_blogger@gmail.com </small></h4> 
+    <h3>اذا كنت تريد التواصل معنا عن طريق الهاتف</h3>
+    <h4> فهذا الرقم الخاص بنا <small> 0791234567 </small></h4>
+    <h3>اذا كنت تريد التواصل معنا عن طريق الفاكس</h3>
+    <h4> فهذا الرقم الخاص بنا <small> 0791234567 </small></h4>
+    <h3>اذا كنت تريد التواصل معنا عن طريق الانستغرام</h3>
+    <h4> فهذا الحساب الخاص بنا <small> blogger_fady </small></h4>
+    <h3>اذا كنت تريد التواصل معنا عن طريق الفيسبوك</h3>
+    <h4> فهذا الحساب الخاص بنا <small> fady_blogger </small></h4>
+    <h4>اذا كنت تريد التواصل معنا عن طريق سناب شات</h3> 
+    <h4> فهذا الرقم الخاص بنا <small> fady_blogger </small></h4>
+    <h3>اذا كنت تريد التواصل معنا عن طريق تيك توك</h3>
+    <h4> فهذا الحساب الخاص بنا <small> blogger_fady </small></h4>
+    
+    <form>
+      <h2><label style="background-color: #95c0ee; text-align: right;">التعليقات والآراء </label></h2>
+      <textarea rows="5" cols="50"></textarea><!--صندوق لتعليقات المستخدم -->
+    <button>إرسال</button>
+    </form>
+      
+  </div>
+
+
+   <div class="input">  
+            <input type="button" value="+" onclick="body.style.zoom='200%'" style="position: absolute; top: 1400px;" />
+            <input type="button" value="=" onclick="body.style.zoom='100%'" style="position: absolute; top: 1450px;" />
+            <input type="button" value="-" onclick="body.style.zoom='50%'" style="position: absolute; top: 1500px;" />
+      </div>
+
+
+  <img src="الصور/صورة 3.jpg" alt="شخص يسخدم الحاسوب" style=" width: 400px;
+  height:300px;
+  position: absolute;
+  left: 20px; /* تبعد الصورة 20px من اليمين */
+  top: 200px; /* تبعد الصورة 200px من الأعلى */
+  border-radius: 50%; /* يجعل الصورة دائرية */
+  object-fit: cover; /* لضمان أن الصورة تناسب الإطار */">
+
+
+  <img src="الصور/صورة 4.jpg" alt="شخص يسخدم الحاسوب" style=" width: 400px;
+  height:300px;
+  position: absolute;
+  right: 20px; /* تبعد الصورة 20px من اليمين */
+  top: 200px; /* تبعد الصورة 200px من الأعلى */
+  border-radius: 50%; /* يجعل الصورة دائرية */
+  object-fit: cover; /* لضمان أن الصورة تناسب الإطار */">
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</html>

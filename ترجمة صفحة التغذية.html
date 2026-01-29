@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="خصائص 3.css">
+  <title>Healthy Nutrition</title>
+
+  <div class="links" style="position: absolute; top: 20px; left: 20px;">
+    <a href="ترجمة الصفحة الرئيسية.html" target="_blank">Home Page</a>
+    <a href="ترجمة صفحة الرياضات.html" target="_blank">Exercises</a>
+    <a href="ترجمة صفحة الأسئلة.html" target="_blank">Your Questions</a>
+    <a href="ترجمة صفحة تسجيل الدخول.html" target="_blank">Login</a>
+    <a href="ترجمة صفحة تواصل معنا.html" target="_blank">Contact Us</a>
+    <a href="التغذية.html" target="_blank">Click to Translate to Arabic</a>
+     <button onclick="readWholePage()" style="right: 345px;"> Click to read the text </button>
+  </div>
+</head>
+
+<body>
+
+   <div class="input">  
+            <input type="button" value="+" onclick="body.style.zoom='200%'" style="position: absolute; right: 20px;" />
+            <input type="button" value="=" onclick="body.style.zoom='100%'" style="position: absolute; right: 80px;" />
+            <input type="button" value="-" onclick="body.style.zoom='50%'" style="position: absolute; right: 140px;" />
+      </div>
+
+    <script>
+    function readWholePage() {
+        const elements = document.querySelectorAll('h1, h2, h3, p, li, ol, td, th, thead, tbody, tr, table , footer');
+
+        let fullText = '';
+        elements.forEach(el => {
+            if (el.innerText.trim() !== '') {
+                fullText += el.innerText + '. ';
+            }
+        });
+
+        const speech = new SpeechSynthesisUtterance(fullText);
+        speech.lang = 'en'; 
+        window.speechSynthesis.speak(speech);
+    }
+</script>
+
+  <style>
+    .background {
+      background: url('الصور/صورة\ 20.jpg') no-repeat center center fixed;
+      background-size: cover;
+      position: fixed;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      z-index: -2;
+    }
+
+    .overlay {
+      background-color: rgba(137, 127, 127, 0.6);
+      position: fixed;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      z-index: -1;
+    }
+  </style>
+  <div class="background">
+    <div class="overlay"></div>
+  </div>
+
+  <b><p>Foods for Weight Loss</p></b>
+  <h1>If you want to lose weight</h1>
+  <h2>These foods are for you because they help you burn fat without affecting your health:</h2>
+  <li>Whole oats: Rich in soluble fiber, slow digestion, increase satiety, ideal for breakfast.</li>
+  <li>Boiled eggs: Complete protein source, helps build muscle, increases satiety.</li>
+  <li>Low-fat Greek yogurt: Contains probiotics and high-quality protein.</li>
+  <li>Lentils and beans: Rich in plant protein and fiber, excellent for vegetarians.</li>
+  <li>Broccoli and cauliflower: Rich in antioxidants and fiber, low in calories.</li>
+  <li>Spinach, arugula, and lettuce: Low-calorie greens full of water and iron.</li>
+  <li>Green apple: High in pectin, reduces fat absorption, healthy snack.</li>
+  <li>Raw almonds: Healthy fats, control hunger, energy without fat storage.</li>
+  <li>Sweet potatoes: Complex carbs, long-lasting energy, great alternative to bread or rice.</li>
+  <li>Chia seeds: Absorb water, expand in stomach, contain omega-3 and fiber.</li>
+  <li>Natural apple cider vinegar: Reduces appetite, regulates blood sugar, use a teaspoon in water.</li>
+  <li>Fresh ginger: Boosts digestion, raises body temperature, good as tea.</li>
+  <li>Spicy chili: Temporarily boosts metabolism, reduces appetite.</li>
+  <li>Water: Essential for hydration, helps with satiety and fat burn.</li>
+  <li>Green tea: Strong antioxidant, helps burn fat without sugar.</li>
+  <li>Black coffee: Contains caffeine, boosts metabolism.</li>
+  <li>Fish: Excellent source of protein and omega-3, best grilled or boiled.</li>
+
+  <b><p>Foods for Weight Gain</p></b>
+  <h1>If you want to gain weight</h1>
+  <h2>These foods help you gain weight and build muscles healthily:</h2>
+  <li>Brown or white rice: Great carbohydrate source, energy booster.</li>
+  <li>Chicken breast: Pure protein, helps muscle building.</li>
+  <li>Fatty fish (salmon – tuna): Omega-3-rich, supports muscle growth.</li>
+  <li>Whole milk: Provides protein, calcium, healthy fats.</li>
+  <li>Natural peanut butter: High in protein and fats, 1 tbsp = 100+ kcal.</li>
+  <li>Banana: High in natural sugars and carbs, perfect pre/post workout.</li>
+  <li>Avocado: Calorie-dense, healthy fats, great in salads or sandwiches.</li>
+  <li>Nuts (walnut – cashew – almond): Calorie and protein-rich snack.</li>
+  <li>Full-fat cheese: Rich in protein, calcium, fats, great snack.</li>
+  <li>Dates: High in natural sugars, mix with milk for energy boost.</li>
+  <li>Olives and olive oil: Healthy fats, boost calories safely.</li>
+  <li>Natural juices (no added sugar): Energy and calorie source, especially when mixed with oats or protein.</li>
+  <li>White or mashed potatoes: Easy carbs, boost weight, cook in olive oil.</li>
+  <li>Fried eggs in olive oil: High-protein, calorie-rich meal, ideal for breakfast.</li>
+  <li>Bulgur: Complex carbs + protein, excellent for muscle gain.</li>
+
+  <b><p>Foods to Increase Height</p></b>
+  <h1>If you want to increase your height</h1>
+  <h2>These foods support bone and body growth naturally:</h2>
+  <li>Milk: Rich in calcium and protein, supports bone development.</li>
+  <li>Eggs: Full of proteins and vitamins that enhance growth.</li>
+  <li>Fish: Rich in omega-3s, promotes bone health.</li>
+  <li>Chicken: Excellent protein source, supports growth.</li>
+  <li>Leafy greens (spinach, kale): Full of growth vitamins/minerals.</li>
+  <li>Nuts: Healthy fats and proteins that support development.</li>
+  <li>Fruits (orange, apple): Packed with essential nutrients.</li>
+  <li>Whole grains (oats, brown rice): Fiber and vitamins for health.</li>
+  <li>Legumes (lentils, beans): Protein and fiber-rich growth foods.</li>
+  <li>Chicken or red meat: Provides protein and zinc for tissue growth.</li>
+  <li>Banana, dates, figs: Provide potassium and essential nutrients.</li>
+
+  <b><p>Weight Loss Meal Plan</p></b>
+  <table border="3" style="width:100%; text-align:left; border-collapse:collapse;">
+    <thead>
+      <tr>
+        <th>Meal</th>
+        <th>Items</th>
+        <th>Notes</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><b>Breakfast</b></td>
+        <td>- ½ cup oats + low-fat milk<br>- Cinnamon + green apple slices</td>
+        <td>High in fiber, keeps you full until noon</td>
+      </tr>
+      <tr>
+        <td><b>Snack 1</b></td>
+        <td>- Handful of almonds (6–8 pcs)<br>- Green tea without sugar</td>
+        <td>Healthy fats suppress hunger</td>
+      </tr>
+      <tr>
+        <td><b>Lunch</b></td>
+        <td>- Grilled chicken breast (120g)<br>- Steamed veggies (broccoli, zucchini, carrots)<br>- ½ cup brown rice</td>
+        <td>Protein + fiber + slow carbs</td>
+      </tr>
+      <tr>
+        <td><b>Snack 2</b></td>
+        <td>- Low-fat Greek yogurt + 1 tbsp chia seeds</td>
+        <td>Boosts digestion and satiety</td>
+      </tr>
+      <tr>
+        <td><b>Dinner</b></td>
+        <td>- 2 boiled eggs<br>- Salad (lettuce, cucumber, arugula, olive oil)</td>
+        <td>Light and protein-rich</td>
+      </tr>
+      <tr>
+        <td><b>Water</b></td>
+        <td>- 2.5 liters daily</td>
+        <td>Boosts metabolism and energy</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <b><p>Weight Gain Meal Plan</p></b>
+  <table border="3" style="width:100%; text-align:left; border-collapse:collapse;">
+    <thead>
+      <tr>
+        <th>Meal</th>
+        <th>Items</th>
+        <th>Notes</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><b>Breakfast</b></td>
+        <td>- 2 fried eggs in olive oil<br>- 2 slices of brown toast<br>- Full-fat milk + 1 tbsp honey</td>
+        <td>High energy morning meal</td>
+      </tr>
+      <tr>
+        <td><b>Snack 1</b></td>
+        <td>- Banana + 1 tbsp peanut butter</td>
+        <td>High-calorie and potassium-rich</td>
+      </tr>
+      <tr>
+        <td><b>Lunch</b></td>
+        <td>- 150g grilled meat/chicken<br>- White rice or whole wheat pasta<br>- Steamed vegetables</td>
+        <td>Provides protein and energy</td>
+      </tr>
+      <tr>
+        <td><b>Snack 2</b></td>
+        <td>- 3–4 dates + handful of nuts<br>- Yogurt or natural juice</td>
+        <td>Increases calories between meals</td>
+      </tr>
+      <tr>
+        <td><b>Dinner</b></td>
+        <td>- Full-fat cheese + bread + avocado<br>- Yogurt</td>
+        <td>Light but calorie-rich</td>
+      </tr>
+      <tr>
+        <td><b>Before Sleep</b></td>
+        <td>- Milk + banana</td>
+        <td>Prevents muscle breakdown at night</td>
+      </tr>
+      <tr>
+        <td><b>Water</b></td>
+        <td>- At least 2 liters</td>
+        <td>Improves digestion and absorption</td>
+      </tr>
+    </tbody>
+  </table>
+  <b><p>Diet Plan to Increase Height</p></b>
+<table border="3" style="width:100%; text-align:left; border-collapse:collapse;">
+    <thead>
+        <tr>
+            <th>Meal</th>
+            <th>Ingredients</th>
+            <th>Notes</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><b>Breakfast</b></td>
+            <td>- 1 egg + white cheese + whole wheat bread<br>- 1 cup milk + 1 tbsp honey<br>- 3 dates or 1 banana</td>
+            <td>Rich in calcium and protein</td>
+        </tr>
+        <tr>
+            <td><b>Snack 1</b></td>
+            <td>- Handful of almonds or pistachios<br>- Fruits like kiwi or guava (high in vitamin C)</td>
+            <td>Boosts immunity</td>
+        </tr>
+        <tr>
+            <td><b>Lunch</b></td>
+            <td>- Grilled chicken/fish + rice<br>- Salad + leafy greens (spinach, lettuce, arugula)<br>- Yogurt</td>
+            <td>Provides zinc, protein, and iron</td>
+        </tr>
+        <tr>
+            <td><b>Snack 2</b></td>
+            <td>- 1 cup yogurt + 1 tbsp flaxseeds or chia seeds</td>
+            <td>Promotes growth hormone production</td>
+        </tr>
+        <tr>
+            <td><b>Dinner</b></td>
+            <td>- Toast with labneh or cheese + tomato and cucumber<br>- 1 cup warm milk</td>
+            <td>Good for sleep and nighttime growth</td>
+        </tr>
+        <tr>
+            <td><b>Before Bed (Optional)</b></td>
+            <td>- 1 banana or a small cup of yogurt</td>
+            <td>Stimulates muscle and bone growth</td>
+        </tr>
+        <tr>
+            <td><b>Supplements (if available)</b></td>
+            <td>- Vitamin D (as prescribed by doctor)<br>- Omega 3</td>
+            <td>Only in case of clear deficiency</td>
+        </tr>
+    </tbody>
+</table>
+
+
+    <footer><a href="ترجمة صفحة الحقوق.html"> © 2025 All rights reserved</a>_ Your Way to Fitness Website</footer>
+</body>
+</html>

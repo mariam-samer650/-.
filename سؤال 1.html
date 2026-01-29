@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>السؤال الأول </title>
+  <link rel="stylesheet" href="خصائص 2.css">
+</head>
+<body>
+   
+    <script>
+    function readArabicText() {
+        const elements = document.querySelectorAll('h1, h3');
+
+        let arabicText = '';
+        elements.forEach(el => {
+            if (el.innerText.trim() !== '') {
+                arabicText += el.innerText + '. ';
+            }
+        });
+
+        const speech = new SpeechSynthesisUtterance(arabicText);
+        speech.lang = 'ar-sa';
+        window.speechSynthesis.speak(speech);
+    }
+</script>
+
+    <div class="links">
+        <a href="الصفحة الرئيسية.html" target="_blank">الصفحة الرئيسية</a>
+        <a href="الرياضات.html" target="_blank">التمارين الرياضية </a>
+        <a href="التغذية.html" target="_blank">التغذية الصحية </a>
+        <a href="صفحة الاهداف.html" target="_blank">اسرار النجاح الرياضي</a>
+        <a href="تسجيل الدخول.html" target="_blank">تسجيل الدخول</a>
+        <a href="تواصل معنا.html" target="_blank">تواصل معنا </a>
+        <button onclick="readArabicText()" style="right: 345px;"> اضغط لقراءة النص العربي </button>
+      </div>
+
+      <div class="login-box">
+    <!-- تعريف دالة-->
+    
+    <form>        
+        <!-- وسم <form> يُستخدم لإنشاء نموذج لجمع بيانات المستخدم -->
+        
+        <h1><label>ما هو هدفك؟ </label></h1>
+        
+        <h3><br><input type="radio" name="ما هو هدفك؟"> انقاص وزني <br></h3>
+        <!--  يُستخدم لإنشاء زر اختيار (radio)-->
+        <h3><input type="radio" name="ما هو هدفك؟"> الحفاظ على وزني<br></h3>
+        <h3><input type="radio" name="ما هو هدفك؟"> زيادة وزني<br></h3>
+        <h3><input type="radio" name="ما هو هدفك؟"> بناء عضلات<br></h3>
+
+        <a href="الأسئلة.html" target="_blank">رجوع</a>
+        <!-- للرجوع لصفحة الأسئلة-->
+
+        <a href="سؤال 2.html" target="_blank">التالي</a>
+        <!-- للذهاب لصفحة السؤال الثاني -->
+    </form>
+</div>
+
+      <div class="input">  
+            <input type="button" value="+" onclick="body.style.zoom='200%'" style="position: absolute; top: 500px;" />
+            <input type="button" value="=" onclick="body.style.zoom='100%'" style="position: absolute; top: 550px;" />
+            <input type="button" value="-" onclick="body.style.zoom='50%'" style="position: absolute; top: 600px;" />
+      </div>
+
+
+
+  <img src="الصور/صورة 7.jpg" alt="شخص يسخدم الحاسوب" style="width: 400px;
+    height:300px;
+    position: absolute;
+    left: 20px;
+    top: 120px; 
+    border-radius: 50%; 
+    object-fit: cover;">
+    <!-- وسم <img> يُستخدم لإضافة صورة مع تحديد المصدر والخصائص مثل الحجم، الموضع، الشكل الدائري، وطريقة عرض الصورة داخل الإطار -->
+
+
+  <img src="الصور/صورة 8.jpg" alt="شخص يسخدم الحاسوب" style=" width: 400px;
+  height:300px;
+  position: absolute;
+  right: 20px; /* تبعد الصورة 20px من اليمين */
+  top: 120px; /* تبعد الصورة 200px من الأعلى */
+  border-radius: 50%; /* يجعل الصورة دائرية */
+  object-fit: cover; /* لضمان أن الصورة تناسب الإطار */">
+  <!-- صورة أخرى بنفس التنسيق ولكن على الجانب الأيمن من الشاشة -->
+
+</body>
+</html>

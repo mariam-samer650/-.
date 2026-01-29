@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>الحقوق محفوظة</title>
+  <style>
+    body {
+      background-color: #d5acf8;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 100px;
+      color: #333;
+    }
+    h1 {
+      color: #444;
+      font-size: 95px;
+    }
+
+    p {
+      font-size: 33px;
+      margin: 20px 0;
+    }
+    a {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    color: white;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 10px 15px;
+    margin: 5px;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 5px;
+    display: inline-block;
+  }
+   a:hover {
+    background: rgba(255, 255, 255, 0.3);
+  }
+  button {
+    color: white;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 10px 15px;
+    margin: 5px;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 5px;
+    display: inline-block;
+  }
+   button:hover {
+    background: rgba(255, 255, 255, 0.3);
+  }
+
+  .input input{color: white;
+    position: absolute;
+    top: 20px;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 10px 15px;
+    margin: 5px;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 5px;
+    display: inline-block;
+  }
+
+  .input input:hover {
+    background: rgba(255, 255, 255, 0.3);
+  }
+  </style>
+</head>
+<body>
+    <script>
+    function readArabicText() {
+        const elements = document.querySelectorAll('h1,p');
+
+        let arabicText = '';
+        elements.forEach(el => {
+            if (el.innerText.trim() !== '') {
+                arabicText += el.innerText + '. ';
+            }
+        });
+
+        const speech = new SpeechSynthesisUtterance(arabicText);
+        speech.lang = 'ar-sa';
+        window.speechSynthesis.speak(speech);
+    }
+</script>
+
+   <a href="الرياضات.html" target="_blank">الرجوع الى صفحة التمارين الرياضية </a>
+   <a href="التغذية.html" target="_blank" style="position: absolute; right: 260px;">الرجوع الى صفحة التغذية الصحية  </a>
+    <a href="صفحة الاهداف.html" target="_blank" style="position: absolute; right: 480px;">الرجوع الى صفحة اسرار النجاح الرياضي </a>
+   <button onclick="readArabicText()" style="position: absolute; top: 17px; right: 750px;"> اضغط لقراءة النص العربي </button>
+    <div class="input">  
+            <input type="button" value="+" onclick="body.style.zoom='200%'" style="position: absolute; left: 20px;" />
+            <input type="button" value="=" onclick="body.style.zoom='100%'" style="position: absolute; left: 80px;" />
+            <input type="button" value="-" onclick="body.style.zoom='50%'" style="position: absolute; left: 140px;" />
+      </div>
+
+
+
+  <h1>الحقوق محفوظة</h1>
+  <p>جميع محتويات هذا الموقع من نصوص وتصاميم وأفكار محمية بموجب قوانين حقوق النشر.</p>
+  <p>يُمنع النسخ أو إعادة الاستخدام بدون إذن صريح من إدارة الموقع.</p>
+  <p> موقع طريقك إلى اللياقة البدنية © 2025</p>
+
+</body>
+</html>

@@ -1,0 +1,154 @@
+    <!DOCTYPE html>
+<html>
+    قراءة النص الانجليزي 
+    
+    <script>
+    function readWholePage() {
+        const elements = document.querySelectorAll('h1, h2, h3, p, li, ol, td, th, thead, tbody, tr, table');
+
+        let fullText = '';
+        elements.forEach(el => {
+            if (el.innerText.trim() !== '') {
+                fullText += el.innerText + '. ';
+            }
+        });
+
+        const speech = new SpeechSynthesisUtterance(fullText);
+        speech.lang = 'en'; 
+        window.speechSynthesis.speak(speech);
+    }
+</script>
+ <button onclick="readWholePage()" style="right: 345px;"> Click to read the text </button>
+
+
+
+قراءة النص العربي
+
+<script>
+    function readArabicText() {
+        const elements = document.querySelectorAll('h1, h2, h3, p, li, ol, td, th, thead, tbody, tr, table');
+
+        let arabicText = '';
+        elements.forEach(el => {
+            if (el.innerText.trim() !== '') {
+                arabicText += el.innerText + '. ';
+            }
+        });
+
+        const speech = new SpeechSynthesisUtterance(arabicText);
+        speech.lang = 'ar-sa';
+        window.speechSynthesis.speak(speech);
+    }
+</script>
+<button onclick="readArabicText()" style="right: 345px;"> اضغط لقراءة النص العربي </button>
+
+
+
+
+
+تعتبم الصورة الخلفية 
+<style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+    }
+    .background {
+      position: relative;
+      background-image: url('الصور/صورة 10.jpg'); /* استبدل بمسار الصورة الخاصة بك */
+      background-size: 100%;
+      background-position: center;
+      height: 100vh;
+    }
+    .overlay {
+      position: absolute;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      background-color: rgba(0, 0, 0, 0.5); /* تعتيم خفيف */
+    }
+  </style>
+</head>
+<body>
+  <div class="background">
+    <div class="overlay"></div>
+  </div>
+
+
+
+  التكبير والتصغير 
+    <input type="button" value="+" onclick="body.style.zoom='200%'" style="left: 20px;" />
+    <input type="button" value="=" onclick="body.style.zoom='100%'" style="left: 80px;" />
+    <input type="button" value="-" onclick="body.style.zoom='50%'" style="left: 150px;" />
+
+
+
+
+  <!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تكبير الصفحة</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        #content {
+            width: 100%;
+            height: 100%;
+            background-color: #f0f0f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: transform 0.3s ease-in-out;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="content">
+        <button onclick="Early()" style="position: absolute; left: 20px;">+ </button>
+        <button onclick="Natural()" style="position: absolute; left: 80px;">=</button>
+        <button onclick="Reduction()" style="position: absolute; left: 140px;">-</button>
+    </div>
+
+    <script>
+        function Early() {
+            document.body.style.transform = "scale(1.4)"; 
+            document.body.style.transformOrigin = " top center"; 
+        }
+
+
+        function Natural() {
+           document.body.style.transform = "scale(1)";
+            document.body.style.transformOrigin = " top center";}
+
+
+         function Reduction() {
+            document.body.style.transform = "scale(0.8)"; 
+            document.body.style.transformOrigin = " top center"; 
+        }
+    </script>
+
+
+    
+
+</body>
+</html>
+
+
+
+
+
+
+
+</html>

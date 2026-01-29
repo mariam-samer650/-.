@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>صفحة تسجيل دخول</title>
+  <link rel="stylesheet" href="خصائص 2.css">
+</head>
+<body>
+  <script>
+    function readArabicText() {
+        const elements = document.querySelectorAll('h1, h2,label');
+
+        let arabicText = '';
+        elements.forEach(el => {
+            if (el.innerText.trim() !== '') {
+                arabicText += el.innerText + '. ';
+            }
+        });
+
+        const speech = new SpeechSynthesisUtterance(arabicText);
+        speech.lang = 'ar-sa';
+        window.speechSynthesis.speak(speech);
+    }
+</script>
+
+
+    <div class="links">
+        <a href="الصفحة الرئيسية.html" target="_blank">الصفحة الرئيسية</a>
+        <a href="الرياضات.html" target="_blank">التمارين الرياضية</a>
+        <a href="التغذية.html" target="_blank">التغذية الصحية </a>
+        <a href="صفحة الاهداف.html" target="_blank">اسرار النجاح الرياضي</a>
+        <a href="الأسئلة.html" target="_blank">أسألة عنكَ</a>
+        <a href="تواصل معنا.html" target="_blank">تواصل معنا </a>
+        <button onclick="readArabicText()" style="right: 345px;"> اضغط لقراءة النص العربي </button>
+        
+      </div>
+
+  <div class="login-box">
+    <h1>  لتسجيل الدخول</h1>
+    <h2 style="text-align: right;">ادخل ما يلي: </h2>
+
+    <label for="code">الاسم الاول  </label>
+    <input type="text" id="code" name="code">
+
+    <label for="lastname">اسم العائلة</label>
+    <input type="text" id="lastname" name="lastname">
+
+    <label for="contact">البريد الإلكتروني أو الرقم الخاص</label>
+    <input type="text" id="contact" name="contact">
+
+    <label for="password">الرمز</label>
+    <input type="text" id="password" name="password">
+    
+
+    <button>إرسال</button>
+  </div>
+
+   <div class="input">  
+            <input type="button" value="+" onclick="body.style.zoom='200%'" style="position: absolute; top: 500px;" />
+            <input type="button" value="=" onclick="body.style.zoom='100%'" style="position: absolute; top: 550px;" />
+            <input type="button" value="-" onclick="body.style.zoom='50%'" style="position: absolute; top: 600px;" />
+      </div>
+  <img src="الصور/صورة 1.jpg" alt="شخص يسخدم الحاسوب" style=" width: 400px;
+  height:300px;
+  position: absolute;
+  left: 20px; /* تبعد الصورة 20px من اليمين */
+  top: 200px; /* تبعد الصورة 200px من الأعلى */
+  border-radius: 50%; /* يجعل الصورة دائرية */
+  object-fit: cover; /* لضمان أن الصورة تناسب الإطار */">
+
+
+  <img src="الصور/صورة 2.jpg" alt="شخص يسخدم الحاسوب" style=" width: 400px;
+  height:300px;
+  position: absolute;
+  right: 20px; /* تبعد الصورة 20px من اليمين */
+  top: 200px; /* تبعد الصورة 200px من الأعلى */
+  border-radius: 50%; /* يجعل الصورة دائرية */
+  object-fit: cover; /* لضمان أن الصورة تناسب الإطار */">
+
+</body>
+</html>

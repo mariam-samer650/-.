@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <title>الحقوق محفوظة</title>
+
+  <style>
+    body {
+      background-color: #b4a1ec;
+      font-family: 'Traditional Arabic', sans-serif;
+      text-align: center;
+      padding: 100px;
+      color: #333;
+    }
+    h1 {
+      color: #444;
+      font-size: 80px;
+    }
+
+    p {
+      font-size: 22px;
+      margin: 20px 0;
+    }
+
+    a {
+    position: absolute;
+    top: 20px;
+    color: white;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 10px 15px;
+    margin: 5px;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 5px;
+    display: inline-block;
+  }
+   a:hover {
+    background: rgba(255, 255, 255, 0.3);
+  }
+  button {
+    position: absolute;
+    top: 20px;
+    color: white;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 10px 15px;
+    margin: 5px;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 5px;
+    display: inline-block;
+  }
+   button:hover {
+    background: rgba(255, 255, 255, 0.3);
+  }
+
+  .input input{color: white;
+    position: absolute;
+    top: 20px;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 10px 15px;
+    margin: 5px;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 5px;
+    display: inline-block;
+  }
+
+  .input input:hover {
+    background: rgba(255, 255, 255, 0.3);
+  }
+
+
+  </style>
+</head>
+<body>
+    <a href="ترجمة صفحة الرياضات.html" target="_blank" style="position: absolute; left: 20px;">Back to the exercise page </a>
+    <a href="ترجمة صفحة التغذية.html" target="_blank" style="position: absolute; left: 230px;">Back to the nutrition page </a>
+    <a href=" صفحة الحقوق.html" target="_blank" style="position: absolute; left: 450px;">Click to translate to Arabic</a>
+
+
+
+     <script>
+    function readWholePage() {
+        const elements = document.querySelectorAll('h1, p');
+
+        let fullText = '';
+        elements.forEach(el => {
+            if (el.innerText.trim() !== '') {
+                fullText += el.innerText + '. ';
+            }
+        });
+
+        const speech = new SpeechSynthesisUtterance(fullText);
+        speech.lang = 'ar'; 
+        window.speechSynthesis.speak(speech);
+    }
+</script>
+
+     <button onclick="readWholePage()"> Click to read the text </button>
+
+
+<div class="input">  
+            <input type="button" value="+" onclick="body.style.zoom='200%'" style="position: absolute; right: 20px;" />
+            <input type="button" value="=" onclick="body.style.zoom='100%'" style="position: absolute; right: 80px;" />
+            <input type="button" value="-" onclick="body.style.zoom='50%'" style="position: absolute; right: 140px;" />
+      </div>
+
+
+  <h1>Copyright Notice </h1>
+  <p> All content on this website, including text, design, and ideas, is protected by copyright laws</p>
+  <p>Reproduction or reuse is prohibited without explicit permission from the site administration.</p>
+  <p> Your Path to Fitness Website © 2025</p>
+ 
+</body>
+</html>

@@ -1,0 +1,147 @@
+body {
+  font-family: 'Traditional Arabic', sans-serif;}
+header {
+ font-family: 'Traditional Arabic', sans-serif;}
+ 
+ 
+ .background {
+      background: url('الصور/صورة\ 21.jpg') no-repeat center center fixed;
+      background-size: cover;
+      position: fixed;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      z-index: -2;
+    }
+
+    .overlay {
+      background-color: rgba(216, 209, 209, 0.376); 
+      position: fixed;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      z-index: -1; 
+    }
+
+    small{font-size: 30px;
+    color: brown;
+    }
+
+    
+    h1 {
+      font-size: 50px;  
+      color: rgb(0, 0, 0);  
+      text-align: center;  
+      margin-top: 100px;
+    }
+
+    h2 {
+      color: #5b45a3;
+      font-size: 35px;
+      margin-bottom: 15px;
+    }
+
+    h3 {
+      margin-top: 30px;
+      color: #0c5229;
+    }
+
+  li {font-size: 26px;
+    line-height: 1.6;}
+
+  p {font-size: 30px; 
+    line-height: 1.6; 
+    text-align: right; 
+    margin-top: 10px;
+ }
+
+  footer{font-size: 25px;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  background-color: rgba(0,0,0,0.4);
+  }
+  
+  footer a {  color: rgb(6, 30, 161);
+    padding: 10px 15px;
+    margin: 5px;
+    text-decoration: none;
+    font-size: 25px;
+    border-radius: 5px;
+    display: inline-block;
+  }
+  .links {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+  }
+
+  .links a {
+    color: white;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 10px 15px;
+    margin: 5px;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 5px;
+    display: inline-block;
+  }
+
+  .links a:hover {
+    background: rgba(255, 255, 255, 0.3);
+  }
+
+
+ table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: right;
+    font-family: 'Traditional Arabic', sans-serif;
+    border: 1px solid black; /* حد خارجي أسود */
+    margin-bottom: 20px;
+}
+
+th {
+    background-color: #8eb1dc;
+    color: rgb(0, 0, 0);
+    padding: 10px;
+    border: 1px solid black; /* حدود الخلايا الرأسية */
+    text-align: center;
+    font-size: 35px;
+}
+
+td {
+    padding: 10px;
+    border: 1px solid black; /* حدود الخلايا العادية */
+    background-color: transparent;
+    text-align: center;
+    font-size: 20px;
+}
+ 
+.links button{ color: white;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 10px 15px;
+    margin: 5px;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 5px;
+    display: inline-block;}
+    .links button:hover {background: rgba(255, 255, 255, 0.3);}
+
+.input input{color: white;
+    position: absolute;
+    top: 20px;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 10px 15px;
+    margin: 5px;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 5px;
+    display: inline-block;
+  }
+
+  .input input:hover {
+    background: rgba(255, 255, 255, 0.3);
+  }
+

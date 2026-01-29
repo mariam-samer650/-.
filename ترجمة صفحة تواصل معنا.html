@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <title> Contact Us Page</title>
+  <link rel="stylesheet" href="خصائص 2.css">
+</head>
+<body>
+   <script>
+    function readWholePage() {
+        const elements = document.querySelectorAll('h1, h2, h3, h4, input');
+
+        let fullText = '';
+        elements.forEach(el => {
+            if (el.innerText.trim() !== '') {
+                fullText += el.innerText + '. ';
+            }
+        });
+
+        const speech = new SpeechSynthesisUtterance(fullText);
+        speech.lang = 'en'; 
+        window.speechSynthesis.speak(speech);
+    }
+</script>
+
+
+    <div class="links" style=" position: absolute; top: 20px; left: 20px;">
+        <a href="ترجمة الصفحة الرئيسية.html" target="_blank">Home </a>
+        <a href="ترجمة صفحة الرياضات.html" target="_blank">Exercises</a>
+        <a href="ترجمة صفحة التغذية.html" target="_blank">Healthy nutrition</a>  
+        <a href="ترجمة صفحة الأسئلة.html" target="_blank">Questions about you</a>
+        <a href="ترجمة صفحة تسجيل الدخول.html" target="_blank">Log in</a>
+        <a href="تواصل معنا.html" target="_blank"> Click to translate to Arabic</a>
+        <button onclick="readWholePage()"> Click to read the text </button>
+      </div>
+
+  <div class="login-box">
+    <h1>   Contact Us</h1>
+
+    <form>          
+        <h2 style="text-align: right;"><label> How would you like to contact us?  </label></h2>
+        <h3><br><input type="radio" name="كيف تريد التواصل معنا؟"> Email <br></h3>
+        <h3><input type="radio" name="كيف تريد التواصل معنا؟"> Phone<br></h3>
+        <h3><input type="radio" name="كيف تريد التواصل معنا؟"> Fax Number <br></h3>  
+    </form>
+    <h3>If you want to contact us by email</h3>
+    <h4> here is our email address <small> mariamalmaharmeh@gmail.com </small></h4> 
+    <h3> If you want to contact us by phone</h3>
+    <h4> here is our number <small> 0791234567 </small></h4>
+    <h3>If you want to contact us by fax</h3>
+    <h4> here is our number <small> 0791234567 </small></h4>
+    <form>
+      <h2><label style="background-color: #95c0ee; text-align: left;">Comments and opinions  </label></h2>
+      <textarea rows="5" cols="50"></textarea>
+    <button>Submit</button>
+    </form>
+  </div>
+      <div class="input">  
+            <input type="button" value="+" onclick="body.style.zoom='200%'" style="position: absolute; right: 20px;" />
+            <input type="button" value="=" onclick="body.style.zoom='100%'" style="position: absolute; right: 80px;" />
+            <input type="button" value="-" onclick="body.style.zoom='50%'" style="position: absolute; right: 140px;" />
+      </div>
+
+
+  <img src="الصور/صورة 4.jpg" alt="شخص يسخدم الحاسوب" style="height:300px;
+  position: absolute;
+  right: 200px; 
+  top: 200px; 
+  border-radius: 50%;
+  object-fit: cover; ">  
+
+
+
+  <img src="الصور/صورة 3.jpg" alt="شخص يسخدم الحاسوب" style=" width: 400px;
+  height:300px;
+  position: absolute;
+  left: 20px; 
+  top: 200px;
+  border-radius: 50%; 
+  object-fit: cover;">
+
+</body>
+</html>

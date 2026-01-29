@@ -1,0 +1,192 @@
+body {
+  font-family: 'Traditional Arabic', sans-serif;
+  /* تحديد  الخط  المستخدم في الصفحة */
+}
+
+header {
+  font-family: 'Traditional Arabic', sans-serif;
+  /* تحديد الخط المستخدم في عنصر الرأس */
+}
+
+.background {
+  background: url('الصور/صورة\ 18.jpg') no-repeat center center fixed;
+  /* تعيين خلفية الصفحة باستخدام صورة وعدم تكرارها، وضبطها في المنتصف */
+  
+  background-size: cover;
+  /* جعل الصورة تغطي كامل العنصر بغض النظر عن حجم الشاشة */
+  
+  position: fixed;
+  /* تثبيت العنصر في مكانه بحيث لا يتحرك عند تمرير الصفحة */
+  
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  /* ضبط العنصر ليغطي كامل الشاشة */
+  
+  z-index: -2;
+  /* تحديد طبقة العنصر بحيث يكون في الخلف */
+}
+
+.overlay {
+  background-color: rgba(180, 172, 172, 0.6);
+  /* إضافة طبقة شفافة فوق الخلفية لإضفاء تأثير التعتيم */
+  
+  position: fixed;
+  /* تثبيت الطبقة في مكانها حتى عند تمرير الصفحة */
+  
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  /* تمديد الطبقة لتغطية الصفحة بالكامل */
+  
+  z-index: -1;
+  /* وضع هذه الطبقة فوق الخلفية ولكن تحت المحتوى الرئيسي */
+}
+
+h1 {
+  color: #05498d;
+  font-size: 40px;
+  /* تحديد لون وحجم العنوان الرئيسي */
+}
+
+h2 {
+  color: #5b45a3;
+  font-size: 35px;
+  margin-bottom: 15px;
+  /* ضبط لون وحجم العنوان الفرعي وإضافة مسافة تحته */
+}
+
+h3 {
+  margin-top: 30px;
+  color: #0c5229;
+  /* تحديد لون العنوان الثالث وإضافة مسافة أعلى العنصر */
+}
+
+li {
+  font-size: 26px;
+  line-height: 1.6;
+  /* ضبط حجم النص داخل عناصر القائمة وتحسين التباعد بين الأسطر */
+}
+
+p {
+  font-size: 50px;
+  color: black;
+  text-align: center;
+  margin-top: 100px;
+  /* ضبط حجم الفقرة ولون النص وتوسيطه وإضافة هامش علوي */
+}
+
+footer {
+  font-size: 25px;
+  color: rgb(255, 255, 255);
+  margin-top: auto;
+  position: relative;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  text-align: center;
+  background-color: rgba(0,0,0,0.4);
+  /* تخصيص خصائص الفوتر بما في ذلك اللون والتنسيق */
+}
+
+footer a {
+  color: rgb(6, 30, 161);
+  padding: 10px 15px;
+  margin: 5px;
+  text-decoration: none;
+  font-size: 25px;
+  border-radius: 5px;
+  display: inline-block;
+  /* تخصيص روابط الفوتر بما في ذلك اللون والحجم والتنسيق */
+}
+
+.links {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  /* تحديد موقع العناصر المرتبطة داخل الصفحة */
+}
+
+.links a {
+  color: white;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 10px 15px;
+  margin: 5px;
+  text-decoration: none;
+  font-size: 16px;
+  border-radius: 5px;
+  display: inline-block;
+  /* تنسيق الروابط داخل العنصر "links" */
+}
+
+.links a:hover {
+  background: rgba(255, 255, 255, 0.3);
+  /* تغيير لون الخلفية عند تمرير الماوس على الروابط */
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: right;
+  font-family: 'Traditional Arabic', sans-serif;
+  border: 1px solid black;
+  margin-bottom: 20px;
+  /* ضبط خصائص الجدول مثل الحجم، الحدود، والمحاذاة */
+}
+
+th {
+  background-color: #8eb1dc;
+  color: rgb(0, 0, 0);
+  padding: 10px;
+  border: 1px solid black;
+  text-align: center;
+  font-size: 35px;
+  /* تخصيص تنسيق خلايا الرأس في الجدول */
+}
+
+td {
+  padding: 10px;
+  border: 1px solid black;
+  background-color: transparent;
+  text-align: center;
+  font-size: 20px;
+  /* ضبط خلايا الجدول الداخلية */
+}
+
+.links button {
+  color: white;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 10px 15px;
+  margin: 5px;
+  text-decoration: none;
+  font-size: 16px;
+  border-radius: 5px;
+  display: inline-block;
+  /* تنسيق الأزرار داخل عنصر "links" */
+}
+
+.links button:hover {
+  background: rgba(255, 255, 255, 0.3);
+  /* تغيير لون الخلفية عند تمرير الماوس على الأزرار */
+}
+
+.input input {
+  color: white;
+  position: absolute;
+  top: 20px;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 10px 15px;
+  margin: 5px;
+  text-decoration: none;
+  font-size: 16px;
+  border-radius: 5px;
+  display: inline-block;
+  /* ضبط تنسيق حقول الإدخال */
+}
+
+.input input:hover {
+  background: rgba(255, 255, 255, 0.3);
+  /* تغيير لون خلفية الإدخال عند تمرير الماوس فوقه */
+}

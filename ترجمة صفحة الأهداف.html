@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="خصائص 4.css">
+  <title> Secrets of Athletic Success </title>
+ 
+  <div class="links" style="position: absolute; top: 20px; left: 20px;">
+    <a href="ترجمة الصفحة الرئيسية.html" target="_blank">Home Page</a>
+    <a href="ترجمة صفحة الرياضات.html" target="_blank">Exercises</a>
+    <a href="ترجمة صفحة التغذية.html" target="_blank">Healthy Nutrition</a>
+    <a href="ترجمة صفحة الأسئلة.html" target="_blank">Your Questions</a>
+    <a href="ترجمة صفحة تسجيل الدخول.html" target="_blank">Login</a>
+    <a href="ترجمة صفحة تواصل معنا.html" target="_blank">Contact Us</a>
+    <a href="صفحة الاهداف.html" target="_blank">Click to Translate to Arabic</a>
+     <button onclick="readWholePage()" style="right: 345px;"> Click to read the text </button>
+  </div>
+</head>
+
+<body>
+ <div class="input">  
+            <input type="button" value="+" onclick="body.style.zoom='200%'" style="position: absolute; right: 20px;" />
+            <input type="button" value="=" onclick="body.style.zoom='100%'" style="position: absolute; right: 80px;" />
+            <input type="button" value="-" onclick="body.style.zoom='50%'" style="position: absolute; right: 140px;" />
+      </div>
+  <script>
+    function readArabicText() {
+      const elements = document.querySelectorAll('h1, p, li, td, th, thead, tbody, tr');
+
+      let arabicText = '';
+      elements.forEach(el => {
+        if (el.innerText.trim() !== '') {
+          arabicText += el.innerText + '. ';
+        }
+      });
+
+      const speech = new SpeechSynthesisUtterance(arabicText);
+      speech.lang = 'ar-sa';
+      window.speechSynthesis.speak(speech);
+    }
+  </script>
+
+  <div class="background">
+    <div class="overlay"></div>
+  </div>
+
+  <b><h1>How Do You Set Your Fitness Goals?</h1></b>
+  <p>Before starting any fitness plan, you need to know where you're heading. Many people begin exercising enthusiastically, then quit after a few days because they haven't set a clear goal. Think: what do you want from exercise? Are you aiming to lose weight? Build muscle? Or just improve your mental health? Each goal has a different approach. After determining the general goal, break it down into smaller steps. For example: if you want to lose 10 kg, make your monthly goal to lose 2 kg. This makes you feel accomplished and prevents frustration. Write down your goals and review them periodically. Be flexible if you need to adjust based on your circumstances.</p>
+  <p><small>Personal tip:</small> Don’t compare yourself to others. Everyone has a different journey. Your success starts when you focus on yourself.</p>
+
+  <b><h1>How to Stick to Your Fitness Routine</h1></b>
+  <p>Consistency is the real key to success, but it's not always easy. Sometimes you lose motivation, feel bored, or have a busy day and think about skipping your workout.</p>
+  <p>That's where smart habits come in:</p>
+  <li><small>Make exercise a habit:</small> Set a specific time daily, just like eating or sleeping.</li>
+  <li><small>Start small:</small> Don’t try to be a hero in one day. Start with five minutes daily and gradually increase the time.</li>
+  <li><small>Make it fun:</small> Choose workouts you enjoy, or try new types like dance or yoga, or join a fitness group.</li>
+  <li><small>Track your progress:</small> Use apps or a notebook to log your achievements. This helps you see progress and stay motivated.</li>
+  <li><small>Reward yourself:</small> After reaching a small goal, treat yourself with something you love, like a favorite meal or a rest day.</li>
+  <li><small>Avoid comparisons:</small> Don’t compare yourself to others. Everyone has a different journey. Focus on yourself.</li>
+  <li><small>Lower your expectations at first:</small> Don’t expect big changes in the first week. Take your time and enjoy the gradual progress.</li>
+  <li><small>Remember why you started:</small> In tough times, recall your reason for starting and what motivated you to commit to this journey.</li>
+  <li><small>Change workouts regularly:</small> Don’t stick to one routine only. Try strength training, running, dancing, yoga, etc.</li>
+  <li><small>Share your journey:</small> Whether with friends or through an app, social support gives a big boost.</li>
+  <p>Remember, commitment is not just a word—it's a lifestyle. Over time, you'll find yourself enjoying the workout more than expected.</p>
+
+  <b><h1>How to Maintain Your Mental Health During Exercise</h1></b>
+  <p>Exercise isn't just for your body—it's for your mental health too. It helps improve mood, reduce stress and anxiety. But how do you maintain your mental health while exercising?</p>
+  <li><small>Choose exercises you enjoy:</small> Don’t force yourself to do workouts you dislike. Pick something fun.</li>
+  <li><small>Make it part of your routine:</small> Set a specific time daily for exercise and make it a habit.</li>
+  <li><small>Listen to your body:</small> If you're tired or exhausted, don’t hesitate to rest. Your mental health is more important than anything.</li>
+  <li><small>Connect with others:</small> Join fitness groups or work out with friends. Social support is very important.</li>
+  <li><small>Avoid comparisons:</small> Don’t compare yourself to others. Everyone has a different journey. Focus on yourself.</li>
+  <li><small>Enjoy the moment:</small> Don’t just think about results. Enjoy every workout moment and celebrate your progress.</li>
+  <li><small>Use music:</small> Listen to music you love while exercising—it gives you extra energy.</li>
+  <li><small>Remember the benefits of exercise:</small> Always remember that exercise benefits both your body and mind.</li>
+  <p>In the end, remember that exercise isn’t just a duty—it’s a chance to improve your life. Enjoy every moment and celebrate every achievement. Here's a flexible weekly fitness routine template:</p>
+
+  <table border="2" style="width:100%; text-align:right; border-collapse:collapse; margin-bottom:20px;">
+    <thead>
+      <tr>
+        <th>Day</th>
+        <th>Suggested Activity</th>
+        <th>Notes</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Sunday</td>
+        <td>Light walking or jogging for 30 minutes</td>
+        <td>Preferably early in the morning</td>
+      </tr>
+      <tr>
+        <td>Monday</td>
+        <td>Bodyweight resistance exercises</td>
+        <td>Squats, push-ups, planks</td>
+      </tr>
+      <tr>
+        <td>Tuesday</td>
+        <td>Rest or stretching exercises</td>
+        <td>To relax the muscles</td>
+      </tr>
+      <tr>
+        <td>Wednesday</td>
+        <td>Cardio workout</td>
+        <td>Jump rope, dance, HIIT</td>
+      </tr>
+      <tr>
+        <td>Thursday</td>
+        <td>Basic strength + core exercises</td>
+        <td>Focus on proper form</td>
+      </tr>
+      <tr>
+        <td>Friday</td>
+        <td>Yoga or meditation</td>
+        <td>To calm the mind and body</td>
+      </tr>
+      <tr>
+        <td>Saturday</td>
+        <td>Optional activity (gym or team sports)</td>
+        <td>Enjoy movement outside your routine</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <b><h1>How to Protect Your Body and Avoid Injuries While Exercising?</h1></b>
+  <p>Injuries are the most discouraging and can push you away from exercising. And because “prevention is better than cure,” here are some simple tips:</p>
+  <li><small>Warm up properly:</small> Before any workout, spend 5–10 minutes warming up, like walking or stretching.</li>
+  <li><small>Listen to your body:</small> If you feel unusual pain, stop immediately. Don’t ignore your body's signals.</li>
+  <li><small>Use proper equipment:</small> Make sure your shoes fit the type of exercise you’re doing. Preferably have special running shoes.</li>
+  <li><small>Avoid overtraining:</small> Don’t try to be a hero in one day. Start slowly and gradually increase workout intensity.</li>
+  <li><small>Learn proper technique:</small> Incorrect form causes more harm than good. Watch trusted videos or consult a trainer.</li>
+  <li><small>Take rest seriously:</small> Don’t overdo it. Dedicate a rest day weekly—your body needs to recover.</li>
+  <li><small>Eat healthy food:</small> Good nutrition boosts recovery and reduces injury risk.</li>
+  <li><small>Use ice:</small> If you feel pain post-workout, apply ice to the area for 15–20 minutes.</li>
+  <li><small>Avoid working out when extremely tired:</small> If you’re exhausted or sick, don’t hesitate to rest.</li>
+  <li><small>Consult a doctor:</small> If you have a previous injury, consult a doctor or physiotherapist before starting any workout plan.</li>
+  <li><small>Don’t exceed your limits:</small> Progress gradually. Don’t suddenly lift heavy weights.</li>
+  <p>Remember, prevention is better than cure. Care for your body—it deserves it. With time, you'll enjoy working out more than you expected.</p>
+</body>
+</html>
+
+<footer><a href="صفحة الحقوق.html">© 2025 All rights reserved</a>_ Your Path to Fitness Website</footer>

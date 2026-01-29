@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <title>Fourth question</title>
+  <link rel="stylesheet" href="خصائص 2.css">
+</head>
+<body>
+   <script>
+    function readWholePage() {
+        const elements = document.querySelectorAll('h1, h3');
+
+        let fullText = '';
+        elements.forEach(el => {
+            if (el.innerText.trim() !== '') {
+                fullText += el.innerText + '. ';
+            }
+        });
+
+        const speech = new SpeechSynthesisUtterance(fullText);
+        speech.lang = 'en'; 
+        window.speechSynthesis.speak(speech);
+    }
+</script>
+
+
+   <div class="links" style=" position: absolute; top: 20px; left: 20px;">
+        <a href="ترجمة الصفحة الرئيسية.html" target="_blank">Home </a>
+        <a href="ترجمة صفحة الرياضات.html" target="_blank">Exercises</a>
+        <a href="ترجمة صفحة التغذية.html" target="_blank">Healthy nutrition</a>  
+        <a href="ترجمة صفحة تسجيل الدخول.html" target="_blank">Sign in</a>
+        <a href="ترجمة صفحة تواصل معنا.html" target="_blank">Contact Us </a>
+        <a href="سؤال 4.html" target="_blank">Click to translate to Arabic</a>
+         <button onclick="readWholePage()"> Click to read the text </button>
+      </div>
+
+      <div class="login-box">
+        <form>        
+            <h1><label>What weight do you aspire to?</label></h2>
+            <h3><br><input type="radio" name="What weight do you aspire to?"> Less than 50 kg <br></h3>
+            <h3><input type="radio" name="What weight do you aspire to?"> 50-60 kg<br></h3>
+            <h3><input type="radio" name="What weight do you aspire to?"> 60-70 kg<br></h3>
+            <h3><input type="radio" name="What weight do you aspire to?"> 70-80 kg<br></h3>
+            <h3><input type="radio" name="What weight do you aspire to?"> 80-90 kg<br></h3>
+            <h3><input type="radio" name="What weight do you aspire to?"> 90-100 kg<br></h3>
+            <h3><input type="radio" name="What weight do you aspire to?"> More than 100 kg<br></h3>
+            <a href="ترجمة السؤال الثالث.html" target="_blank">Back</a>
+            <a href="ترجمة السؤال الخامس.html" target="_blank">Next</a>
+        </form>
+      </div>
+
+
+             <div class="input">  
+            <input type="button" value="+" onclick="body.style.zoom='200%'" style="position: absolute; right: 20px;" />
+            <input type="button" value="=" onclick="body.style.zoom='100%'" style="position: absolute; right: 80px;" />
+            <input type="button" value="-" onclick="body.style.zoom='50%'" style="position: absolute; right: 140px;" />
+      </div>
+
+
+
+  <img src="الصور/صورة 13.jpg" alt="شخص يسخدم الحاسوب" style=" width: 400px;
+  height:300px;
+  position: absolute;
+  right: 200px; 
+  top: 200px;
+  border-radius: 50%; 
+  object-fit: cover;">  
+
+
+
+  <img src="الصور/صورة 14.jpg" alt="شخص يسخدم الحاسوب" style=" width: 400px;
+  height:300px;
+  position: absolute;
+  left: 20px; 
+  top: 200px;
+  border-radius: 50%; 
+  object-fit: cover;">
+  
+
+</body>
+</html>

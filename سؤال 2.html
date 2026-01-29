@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>السؤال الثاني </title>
+  <link rel="stylesheet" href="خصائص 2.css">
+</head>
+<body>
+    <script>
+    function readArabicText() {
+        const elements = document.querySelectorAll('h1, h3');
+
+        let arabicText = '';
+        elements.forEach(el => {
+            if (el.innerText.trim() !== '') {
+                arabicText += el.innerText + '. ';
+            }
+        });
+
+        const speech = new SpeechSynthesisUtterance(arabicText);
+        speech.lang = 'ar-sa';
+        window.speechSynthesis.speak(speech);
+    }
+</script>
+
+    <div class="links">
+        <a href="الصفحة الرئيسية.html" target="_blank">الصفحة الرئيسية</a>
+        <a href="الرياضات.html" target="_blank">التمارين الرياضية</a>
+        <a href="التغذية.html" target="_blank">التغذية الصحية </a>
+        <a href="صفحة الاهداف.html" target="_blank">اسرار النجاح الرياضي</a>
+        <a href="تسجيل الدخول.html" target="_blank">تسجيل الدخول</a>
+        <a href="تواصل معنا.html" target="_blank">تواصل معنا </a>
+        <button onclick="readArabicText()" style="right: 345px;"> اضغط لقراءة النص العربي </button>
+      </div>
+
+      <div class="login-box">
+        <form>        
+            <h1><label>ما هو وزنك الحالي؟ </label></h2>
+            <h3><br><input type="radio" name="ما هو وزنك الحالي؟"> أقل من 50 كغ <br></h3>
+            <h3><input type="radio" name="ما هو وزنك الحالي؟"> 60-50 كغ<br></h3>
+            <h3><input type="radio" name="ما هو وزنك الحالي؟"> 70-60 كغ<br></h3>
+            <h3><input type="radio" name="ما هو وزنك الحالي؟"> 80-70 كغ<br></h3>
+            <h3><input type="radio" name="ما هو وزنك الحالي؟"> 90-80 كغ<br></h3>
+            <h3><input type="radio" name="ما هو وزنك الحالي؟"> 100-90 كغ<br></h3>
+            <h3><input type="radio" name="ما هو وزنك الحالي؟"> أكثر من 100 كغ<br></h3>
+            <a href="سؤال 1.html" target="_blank">رجوع</a>
+            <a href="سؤال 3.html" target="_blank">التالي</a>
+        </form>
+      </div>
+
+       <div class="input">  
+            <input type="button" value="+" onclick="body.style.zoom='200%'" style="position: absolute; top: 500px;" />
+            <input type="button" value="=" onclick="body.style.zoom='100%'" style="position: absolute; top: 550px;" />
+            <input type="button" value="-" onclick="body.style.zoom='50%'" style="position: absolute; top: 600px;" />
+      </div>
+
+
+  <img src="الصور/صورة 9.jpg" alt="شخص يسخدم الحاسوب" style="width: 400px;
+    height:300px;
+    position: absolute;
+    left: 20px;
+    top: 200px; 
+    border-radius: 50%; 
+    object-fit: cover;">
+
+
+  <img src="الصور/صورة 10.jpg" alt="شخص يسخدم الحاسوب" style=" width: 400px;
+  height:300px;
+  position: absolute;
+  right: 20px; /* تبعد الصورة 20px من اليمين */
+  top: 200px; /* تبعد الصورة 200px من الأعلى */
+  border-radius: 50%; /* يجعل الصورة دائرية */
+  object-fit: cover; /* لضمان أن الصورة تناسب الإطار */">
+
+</body>
+</html>

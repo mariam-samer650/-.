@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <title> Questions about you </title>
+  <link rel="stylesheet" href="خصائص 2.css">
+</head>
+<body>
+   <script>
+    function readWholePage() {
+        const elements = document.querySelectorAll('h1, h2');
+
+        let fullText = '';
+        elements.forEach(el => {
+            if (el.innerText.trim() !== '') {
+                fullText += el.innerText + '. ';
+            }
+        });
+
+        const speech = new SpeechSynthesisUtterance(fullText);
+        speech.lang = 'en'; 
+        window.speechSynthesis.speak(speech);
+    }
+</script>
+
+
+    <div class="links" style=" position: absolute; top: 20px; left: 20px;">
+        <a href="ترجمة الصفحة الرئيسية.html" target="_blank">Home </a>
+        <a href="ترجمة صفحة التغذية.html" target="_blank">Healthy nutrition</a>  
+        <a href="ترجمة صفحة الرياضات.html" target="_blank">Exercises</a>
+        <a href="ترجمة صفحة تسجيل الدخول.html" target="_blank">Sign in</a>
+        <a href="ترجمة صفحة تواصل معنا.html" target="_blank">Contact us</a>
+        <a href="الأسئلة.html" target="_blank">Click to translate to Arabic</a>
+        <button onclick="readWholePage()"> Click to read the text </button>
+      </div>
+
+  <div class="login-box" style="margin-top: 150px;">
+    <h1> I'll ask you some questions </h1>
+    <h1> so I can give you personalized instructions</h1>
+    <h1>about exercise and nutrition </h1>
+    <h2 style="color: rgb(138, 22, 22);">Don't worry, it's simple and won't be annoying! </h2>
+    <button onclick="window.location.href=' ترجمة السؤال الأول.html'">Let's start now </button>
+  </div>
+
+
+         <div class="input">  
+            <input type="button" value="+" onclick="body.style.zoom='200%'" style="position: absolute; right: 20px;" />
+            <input type="button" value="=" onclick="body.style.zoom='100%'" style="position: absolute; right: 80px;" />
+            <input type="button" value="-" onclick="body.style.zoom='50%'" style="position: absolute; right: 140px;" />
+      </div>
+
+
+  <img src="الصور/صورة 5.jpg" alt="شخص يسخدم الحاسوب" style="height:300px;
+  position: absolute;
+  right: 200px; 
+  top: 200px; 
+  border-radius: 50%;
+  object-fit: cover; ">  
+
+
+
+  <img src="الصور/صورة 6.jpg" alt="شخص يسخدم الحاسوب" style=" width: 400px;
+  height:300px;
+  position: absolute;
+  left: 20px; 
+  top: 200px;
+  border-radius: 50%; 
+  object-fit: cover;">
+</body>
+</html>

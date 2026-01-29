@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <title> Fifth question</title>
+  <link rel="stylesheet" href="خصائص 2.css">
+</head>
+<body>
+  <script>
+    function readWholePage() {
+        const elements = document.querySelectorAll('h1, h3');
+
+        let fullText = '';
+        elements.forEach(el => {
+            if (el.innerText.trim() !== '') {
+                fullText += el.innerText + '. ';
+            }
+        });
+
+        const speech = new SpeechSynthesisUtterance(fullText);
+        speech.lang = 'en'; 
+        window.speechSynthesis.speak(speech);
+    }
+</script>
+
+    <div class="links" style=" position: absolute; top: 20px; left: 20px;">
+        <a href="ترجمة الصفحة الرئيسية.html" target="_blank">Home </a>
+        <a href="ترجمة صفحة الرياضات.html" target="_blank">Exercises</a>
+        <a href="ترجمة صفحة التغذية.html" target="_blank">Healthy nutrition</a>  
+        <a href="ترجمة صفحة تسجيل الدخول.html" target="_blank">Sign in</a>
+        <a href="ترجمة صفحة تواصل معنا.html" target="_blank">Contact Us </a>
+        <a href="سؤال 5.html" target="_blank">Click to translate to Arabic</a>
+        <button onclick="readWholePage()"> Click to read the text </button>
+      </div>
+
+      <div class="login-box">
+        <form>        
+            <h1><label>Why do you want to lose weight? </label></h2>
+            <h3><br><input type="checkbox" name="Why do you want to lose weight?">  To maintain my health <br></h3>
+            <h3><input type="checkbox" name="Why do you want to lose weight?">  To look better <br></h3>
+            <h3><input type="checkbox" name="Why do you want to lose weight?">  To improve my fitness and flexibility<br></h3>
+            <h3><input type="checkbox" name="Why do you want to lose weight?">  To increase my self-confidence<br></h3>
+            <a href="ترجمة السؤال الرابع.html" target="_blank">Back</a>
+            <a href="ترجمة صفحة الرياضات.html" target="_blank">Exercises that are right for you</a>
+        </form>
+      </div>
+
+
+             <div class="input">  
+            <input type="button" value="+" onclick="body.style.zoom='200%'" style="position: absolute; right: 20px;" />
+            <input type="button" value="=" onclick="body.style.zoom='100%'" style="position: absolute; right: 80px;" />
+            <input type="button" value="-" onclick="body.style.zoom='50%'" style="position: absolute; right: 140px;" />
+      </div>
+
+
+ <img src="الصور/صورة 15.jpg" alt="شخص يسخدم الحاسوب" style=" width: 400px ;height:300px;
+  position: absolute;
+  right: 200px; 
+  top: 100px; 
+  border-radius: 50%;
+  object-fit: cover; ">  
+
+
+
+  <img src="الصور/صورة 16.jpg" alt="شخص يسخدم الحاسوب" style=" width: 400px;
+  height:300px;
+  position: absolute;
+  left: 20px; 
+  top: 100px;
+  border-radius: 50%; 
+  object-fit: cover;">
+</body>
+</html>
